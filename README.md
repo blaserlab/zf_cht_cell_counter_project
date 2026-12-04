@@ -5,10 +5,12 @@ This repository is for reviewers who want to inspect how we trained and evaluate
 | If you want to… | Start here |
 | --- | --- |
 | Inspect an experiment or trace a plotted result | Use the figure guide below. |
-| Regenerate the computational figure panels and supplementary tables | Follow the [`zf_im` v1.0.1 README][analysis] with `zfcht.cellcounter.datapkg_1.0.0.tar.gz` from the manuscript review bundle. The figure build uses the processed data and requires no raw images or model weights. |
-| Run the counter on new images | Use the maintained [`zf_cht_cell_counter` software and CLI documentation][counter]. |
+| Regenerate the computational figure panels and supplementary tables | Follow the [`zf_im` v1.0.1 README][analysis] with `zfcht.cellcounter.datapkg_1.0.0.tar.gz` from the [manuscript Zenodo record][manuscript]. The figure build uses the processed data and requires no raw images or model weights. |
+| Run the counter on new images | Use the maintained [counter and CLI instructions][counter]. The [software record][software] pairs the release with six example images and expected counts. |
 
-The [data-package repository][data-package] describes the distribution. The 49 processed objects ship in the tarball supplied with the manuscript. If you received only a Git checkout, request the tarball from the corresponding author at bradley.blaser@osumc.edu. Its SHA-256 is `2908b8a21f91e991bccef4482e062ddeeaf40c490705f85c5bbe2deae484ad6b`.
+The [data-package repository][data-package] describes the distribution. Download the tarball containing all 49 processed objects from the [manuscript Zenodo record][manuscript]. Its SHA-256 is `2908b8a21f91e991bccef4482e062ddeeaf40c490705f85c5bbe2deae484ad6b`.
+
+The pretrained [CHT and HSPC models][models] are maintained by the Blaser Lab on Hugging Face. The reviewer demo uses the [pinned model revision][model-pin].
 
 ## Trace a manuscript result
 
@@ -38,8 +40,11 @@ For the Figure 3 column definitions, run `help("full_pipeline_validation_inst_me
 
 [analysis]: https://github.com/blaserlab/zf_im/tree/v1.0.1#readme
 [data-package]: https://github.com/blaserlab/zfcht.cellcounter.datapkg
-[counter]: https://github.com/x-vesco/zf_cht_cell_counter
-[counter-pin]: https://github.com/x-vesco/zf_cht_cell_counter/commit/9726df2e2098ebed2e12ecfbce429a8e23e490d3
+[counter]: https://github.com/blaserlab/zf_cht_cell_counter
+[manuscript]: https://doi.org/10.5281/zenodo.24786496
+[software]: https://doi.org/10.5281/zenodo.24786595
+[models]: https://huggingface.co/OSUblaserlab/zf_cht_cell_counter
+[model-pin]: https://huggingface.co/OSUblaserlab/zf_cht_cell_counter/tree/7342210a59633f2942931a05416d2b1f4f2272c1
 [fig2]: https://github.com/blaserlab/zf_im/blob/v1.0.1/R/figs/composition/fig_2_panel.R
 [fig3]: https://github.com/blaserlab/zf_im/blob/v1.0.1/R/figs/composition/fig_3_panel.R
 [fig4]: https://github.com/blaserlab/zf_im/blob/v1.0.1/R/figs/composition/fig_4_panel.R
